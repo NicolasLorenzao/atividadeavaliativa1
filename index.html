@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torre Eiffel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="Titilo">Informações sobre a Torre Eiffel</h1> 
+  
+  <img src="Imagem.jpg" alt="" id="imagem" style="width: 950px ;">
+
+  <p id="Frase">A Torre Eiffel é um monumento de 330 metros de altura localizado em Paris. Fez parte da Exposição Universal de 1889, sendo hoje um dos maiores símbolos culturais da França.</p>
+  <script>
+    
+    const imagem = document.getElementById("imagem");
+    const texto = document.getElementById("Frase");
+
+    
+
+    texto.addEventListener("click", clicar);
+    imagem.addEventListener("mouseover", dentro);
+    imagem.addEventListener("mouseout", fora);
+
+
+    
+
+    function clicar(){
+            texto.innerHTML = "A Torre Eiffel é um monumento localizado em Paris, capital da França. Foi construída entre 1887 e 1889 para a Exposição Universal, que aconteceu na cidade no centenário da Revolução Francesa. À época, a Torre Eiffel representava a modernidade da indústria francesa e a vanguarda das artes. Seu projeto foi desenvolvido e executado por engenheiros da empresa de Gustave Eiffel.O monumento deveria ter sido desfeito 20 anos após a sua abertura, mas isso não aconteceu. A transformação da Torre Eiffel em um importante observatório meteorológico e torre de transmissão de rádio militar e civil, e posteriormente de televisão, permitiu a sua permanência. Mais de 7 milhões de pessoas visitam a Torre Eiffel anualmente, o que a torna o principal ponto turístico do território francês e um dos monumentos pagos mais visitados do mundo.";
+        }
+
+    
+
+    function dentro(){
+            imagem.src = "imagem3.jpg";
+        }
+
+        function fora(){
+            imagem.src = "imagem.jpg";
+        }
+
+
+
+
+  </script>
+
+
+
+</body>
+</html>
